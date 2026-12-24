@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+## 0.13.0.5 — 2026-12-24
+
+**Star Citizen com a cara de cada nave:** o painel do celular muda sozinho conforme o fabricante: cores, formato das teclas e fundo lembram o cockpit dele. São 19, de RSI e Drake a Banu e Vanduul. As teclas ficam no mesmo lugar, o combate continua vermelho, e a cor que você escolheu para uma nave continua valendo.
+
+- **Logotipo do fabricante** (16 dos 19): aparece grande quando você senta numa nave desligada (antes o celular mostrava só o nome) e na barra de baixo quando você desliga a nave sem se levantar.
+- **Tecla Quântico:** um toque rápido entra no modo quântico; segurar aciona o salto, também direto do modo voo; um toque com ele ativo desliga.
+- **Celular:** os textos agora dizem sempre "celular". Na busca das configurações, "telefone" continua achando.
+- **Mais seguro no Wi-Fi:** o endereço usado pelo antigo pareamento por QR, que respondia sem chave, saiu. O celular continua pareando pelo cabo.
+- **Corrigido:** o aviso de configurações perdidas dizia "Achamos uma cópia" mesmo sem nenhuma cópia guardada.
+
 ## 0.13.0.4 — 2026-12-24
 
 **O programa agora se chama FrameLink também por dentro da pasta:** o arquivo é `FrameLink.exe`. A troca acontece sozinha na atualização, e os atalhos são acertados.

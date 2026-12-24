@@ -119,4 +119,4 @@ volta se a pasta for apagada. Uma senha digitada dentro de um atalho ou página 
 ## Licença
 
 Copyright © 2026 SHIROSLAYER. Todos os direitos reservados. O uso é gratuito; veja a [licença](LICENCA.md). As partes de
-terceiros e as licenças delas estão em [THIRD-PARTY-NOTICES.txt](agent/PhoneBox.Agent/THIRD-PARTY-NOTICES.txt).
+terceiros e as licenças delas estão em [THIRD-PARTY-NOTICES.txt](agent/FrameLink.Agent/THIRD-PARTY-NOTICES.txt).

@@ -1,0 +1,1307 @@
+{
+"source": "robertsspaceindustries.com/ship-matrix",
+"count": 256,
+"makers": {
+"AEGS": "Aegis Dynamics",
+"ANVL": "Anvil Aerospace",
+"XNAA": "Aopoa",
+"ARGO": "Argo Astronautics",
+"BANU": "Banu",
+"CNOU": "Consolidated Outland",
+"CRUS": "Crusader Industries",
+"DRAK": "Drake Interplanetary",
+"ESPR": "Esperia",
+"GAMA": "Gatac Manufacture",
+"GREY": "Grey's Market",
+"GRIN": "Greycat Industrial",
+"KRIG": "Kruger Intergalactic",
+"MRAI": "Mirai",
+"MISC": "MISC",
+"ORIG": "Origin Jumpworks",
+"RSI": "Roberts Space Industries",
+"TMBL": "Tumbril",
+"VNCL": "Vanduul"
+},
+"ships": [
+{
+"n": "Avenger Stalker",
+"m": "AEGS",
+"f": "Interceptor"
+},
+{
+"n": "Avenger Titan",
+"m": "AEGS",
+"f": "Light Freight"
+},
+{
+"n": "Avenger Titan Renegade",
+"m": "AEGS",
+"f": "Light Freight"
+},
+{
+"n": "Avenger Warlock",
+"m": "AEGS",
+"f": "Interdiction"
+},
+{
+"n": "Eclipse",
+"m": "AEGS",
+"f": "Stealth Bomber"
+},
+{
+"n": "Gladius",
+"m": "AEGS",
+"f": "Light Fighter"
+},
+{
+"n": "Gladius Pirate Edition",
+"m": "AEGS",
+"f": "Light Fighter"
+},
+{
+"n": "Gladius Valiant",
+"m": "AEGS",
+"f": "Light Fighter"
+},
+{
+"n": "Hammerhead",
+"m": "AEGS",
+"f": "Heavy Gunship"
+},
+{
+"n": "Idris-M",
+"m": "AEGS",
+"f": "Frigate"
+},
+{
+"n": "Idris-P",
+"m": "AEGS",
+"f": "Frigate"
+},
+{
+"n": "Javelin",
+"m": "AEGS",
+"f": "Destroyer"
+},
+{
+"n": "Nautilus",
+"m": "AEGS",
+"f": "Minelayer"
+},
+{
+"n": "Nautilus Solstice Edition",
+"m": "AEGS",
+"f": "Minelayer"
+},
+{
+"n": "Reclaimer",
+"m": "AEGS",
+"f": "Heavy Salvage"
+},
+{
+"n": "Redeemer",
+"m": "AEGS",
+"f": "Gunship"
+},
+{
+"n": "Retaliator",
+"m": "AEGS",
+"f": "Modular"
+},
+{
+"n": "Sabre",
+"m": "AEGS",
+"f": "Stealth Fighter"
+},
+{
+"n": "Sabre Comet",
+"m": "AEGS",
+"f": "Stealth Fighter"
+},
+{
+"n": "Sabre Firebird",
+"m": "AEGS",
+"f": "Stealth Fighter"
+},
+{
+"n": "Sabre Peregrine",
+"m": "AEGS",
+"f": "Racing"
+},
+{
+"n": "Sabre Raven",
+"m": "AEGS",
+"f": "Interdiction"
+},
+{
+"n": "Sabre Raven EX",
+"m": "AEGS",
+"f": "Medium Fighter"
+},
+{
+"n": "Tiburon",
+"m": "AEGS",
+"f": "Heavy Gunship"
+},
+{
+"n": "Vanguard Harbinger",
+"m": "AEGS",
+"f": "Heavy Fighter / Bomber"
+},
+{
+"n": "Vanguard Hoplite",
+"m": "AEGS",
+"f": "Dropship"
+},
+{
+"n": "Vanguard Sentinel",
+"m": "AEGS",
+"f": "Heavy Fighter / Bomber"
+},
+{
+"n": "Vanguard Warden",
+"m": "AEGS",
+"f": "Heavy Fighter"
+},
+{
+"n": "Vulcan",
+"m": "AEGS",
+"f": "Medium Repair / Medium Refuel"
+},
+{
+"n": "Arrow",
+"m": "ANVL",
+"f": "Light Fighter"
+},
+{
+"n": "Asgard",
+"m": "ANVL",
+"f": "Dropship"
+},
+{
+"n": "C8 Pisces",
+"m": "ANVL",
+"f": "Pathfinder"
+},
+{
+"n": "C8R Pisces",
+"m": "ANVL",
+"f": "Medical"
+},
+{
+"n": "C8X Pisces Expedition",
+"m": "ANVL",
+"f": "Pathfinder"
+},
+{
+"n": "Carrack",
+"m": "ANVL",
+"f": "Expedition"
+},
+{
+"n": "Carrack Expedition",
+"m": "ANVL",
+"f": "Expedition"
+},
+{
+"n": "Carrack Expedition w/C8X",
+"m": "ANVL",
+"f": "Expedition"
+},
+{
+"n": "Carrack w/C8X",
+"m": "ANVL",
+"f": "Expedition"
+},
+{
+"n": "Crucible",
+"m": "ANVL",
+"f": "Heavy Repair"
+},
+{
+"n": "F7A Hornet Mk I",
+"m": "ANVL",
+"f": "Medium Fighter"
+},
+{
+"n": "F7A Hornet Mk II",
+"m": "ANVL",
+"f": "Medium Fighter"
+},
+{
+"n": "F7C Hornet Mk I",
+"m": "ANVL",
+"f": "Medium Fighter"
+},
+{
+"n": "F7C Hornet Mk II",
+"m": "ANVL",
+"f": "Medium Fighter"
+},
+{
+"n": "F7C Hornet Wildfire Mk I",
+"m": "ANVL",
+"f": "Medium Fighter"
+},
+{
+"n": "F7C-M Super Hornet Heartseeker Mk I",
+"m": "ANVL",
+"f": "Medium Fighter"
+},
+{
+"n": "F7C-M Super Hornet Mk I",
+"m": "ANVL",
+"f": "Medium Fighter"
+},
+{
+"n": "F7C-M Super Hornet Mk II",
+"m": "ANVL",
+"f": "Medium Fighter"
+},
+{
+"n": "F7C-R Hornet Tracker Mk I",
+"m": "ANVL",
+"f": "Pathfinder"
+},
+{
+"n": "F7C-R Hornet Tracker Mk II",
+"m": "ANVL",
+"f": "Pathfinder"
+},
+{
+"n": "F7C-S Hornet Ghost Mk I",
+"m": "ANVL",
+"f": "Stealth Fighter"
+},
+{
+"n": "F7C-S Hornet Ghost Mk II",
+"m": "ANVL",
+"f": "Stealth Fighter"
+},
+{
+"n": "F8C Lightning",
+"m": "ANVL",
+"f": "Heavy Fighter"
+},
+{
+"n": "F8C Lightning Executive Edition",
+"m": "ANVL",
+"f": "Heavy Fighter"
+},
+{
+"n": "Gladiator",
+"m": "ANVL",
+"f": "Bomber"
+},
+{
+"n": "Hawk",
+"m": "ANVL",
+"f": "Light Fighter"
+},
+{
+"n": "HM6 Ballista",
+"m": "ANVL",
+"f": "Anti-Air"
+},
+{
+"n": "HM6 Centurion",
+"m": "ANVL",
+"f": "Anti-Air"
+},
+{
+"n": "HM6 Spartan",
+"m": "ANVL",
+"f": "Passenger"
+},
+{
+"n": "Hurricane",
+"m": "ANVL",
+"f": "Heavy Fighter"
+},
+{
+"n": "Legionnaire",
+"m": "ANVL",
+"f": "Boarding"
+},
+{
+"n": "Liberator",
+"m": "ANVL",
+"f": "Light Carrier"
+},
+{
+"n": "Odin",
+"m": "ANVL",
+"f": "Battlecruiser"
+},
+{
+"n": "Paladin",
+"m": "ANVL",
+"f": "Gunship"
+},
+{
+"n": "Terrapin",
+"m": "ANVL",
+"f": "Pathfinder"
+},
+{
+"n": "Terrapin Medic",
+"m": "ANVL",
+"f": "Medical"
+},
+{
+"n": "Valkyrie",
+"m": "ANVL",
+"f": "Dropship"
+},
+{
+"n": "Valkyrie Liberator Edition",
+"m": "ANVL",
+"f": "Dropship"
+},
+{
+"n": "Khartu-al",
+"m": "XNAA",
+"f": "Light Fighter"
+},
+{
+"n": "Nox",
+"m": "XNAA",
+"f": "Racing"
+},
+{
+"n": "Nox Kue",
+"m": "XNAA",
+"f": "Racing"
+},
+{
+"n": "San'tok.yāi",
+"m": "XNAA",
+"f": "Medium Fighter"
+},
+{
+"n": "Argo Mole Carbon Edition",
+"m": "ARGO",
+"f": "Medium Mining"
+},
+{
+"n": "Argo Mole Talus Edition",
+"m": "ARGO",
+"f": "Medium Mining"
+},
+{
+"n": "ATLS",
+"m": "ARGO",
+"f": "Cargo"
+},
+{
+"n": "ATLS GEO",
+"m": "ARGO",
+"f": "Mining"
+},
+{
+"n": "ATLS IKTI Akuma",
+"m": "ARGO",
+"f": "Combat"
+},
+{
+"n": "CSV-SM",
+"m": "ARGO",
+"f": "Light Freight"
+},
+{
+"n": "MOLE",
+"m": "ARGO",
+"f": "Medium Mining"
+},
+{
+"n": "MOTH",
+"m": "ARGO",
+"f": "Medium Salvage"
+},
+{
+"n": "MPUV",
+"m": "ARGO",
+"f": "Light Freight"
+},
+{
+"n": "RAFT",
+"m": "ARGO",
+"f": "Medium Freight"
+},
+{
+"n": "SRV",
+"m": "ARGO",
+"f": "Recovery"
+},
+{
+"n": "Defender",
+"m": "BANU",
+"f": "Light Fighter"
+},
+{
+"n": "Merchantman",
+"m": "BANU",
+"f": "Heavy Freight"
+},
+{
+"n": "HoverQuad",
+"m": "CNOU",
+"f": "Passenger"
+},
+{
+"n": "Mustang Alpha",
+"m": "CNOU",
+"f": "Starter / Light Freight"
+},
+{
+"n": "Mustang Alpha Vindicator",
+"m": "CNOU",
+"f": "Starter / Light Freight"
+},
+{
+"n": "Mustang Beta",
+"m": "CNOU",
+"f": "Pathfinder"
+},
+{
+"n": "Mustang Delta",
+"m": "CNOU",
+"f": "Light Fighter"
+},
+{
+"n": "Mustang Gamma",
+"m": "CNOU",
+"f": "Racing"
+},
+{
+"n": "Mustang Omega",
+"m": "CNOU",
+"f": "Racing"
+},
+{
+"n": "Nomad",
+"m": "CNOU",
+"f": "Starter / Light Freight"
+},
+{
+"n": "Pioneer",
+"m": "CNOU",
+"f": "Heavy Construction"
+},
+{
+"n": "A1 Spirit",
+"m": "CRUS",
+"f": "Bomber"
+},
+{
+"n": "A2 Hercules",
+"m": "CRUS",
+"f": "Heavy Bomber"
+},
+{
+"n": "Ares Inferno",
+"m": "CRUS",
+"f": "Heavy Fighter"
+},
+{
+"n": "Ares Ion",
+"m": "CRUS",
+"f": "Heavy Fighter"
+},
+{
+"n": "C1 Spirit",
+"m": "CRUS",
+"f": "Light Freight"
+},
+{
+"n": "C2 Hercules",
+"m": "CRUS",
+"f": "Medium Freight"
+},
+{
+"n": "E1 Spirit",
+"m": "CRUS",
+"f": "Passenger"
+},
+{
+"n": "Genesis",
+"m": "CRUS",
+"f": "Passenger"
+},
+{
+"n": "Intrepid",
+"m": "CRUS",
+"f": "Starter / Light Freight"
+},
+{
+"n": "M2 Hercules",
+"m": "CRUS",
+"f": "Medium Freight"
+},
+{
+"n": "Mercury",
+"m": "CRUS",
+"f": "Medium Freight"
+},
+{
+"n": "Buccaneer",
+"m": "DRAK",
+"f": "Light Fighter"
+},
+{
+"n": "Caterpillar",
+"m": "DRAK",
+"f": "Medium Freight"
+},
+{
+"n": "Clipper",
+"m": "DRAK",
+"f": "Generalist"
+},
+{
+"n": "Corsair",
+"m": "DRAK",
+"f": "Expedition"
+},
+{
+"n": "Cutlass Black",
+"m": "DRAK",
+"f": "Light Freight / Medium Fighter"
+},
+{
+"n": "Cutlass Blue",
+"m": "DRAK",
+"f": "Interdiction"
+},
+{
+"n": "Cutlass Red",
+"m": "DRAK",
+"f": "Medical"
+},
+{
+"n": "Cutlass Steel",
+"m": "DRAK",
+"f": "Dropship"
+},
+{
+"n": "Cutter",
+"m": "DRAK",
+"f": "Starter / Pathfinder"
+},
+{
+"n": "Cutter Rambler",
+"m": "DRAK",
+"f": "Expedition"
+},
+{
+"n": "Cutter Scout",
+"m": "DRAK",
+"f": "Pathfinder"
+},
+{
+"n": "Dragonfly Black",
+"m": "DRAK",
+"f": "Racing"
+},
+{
+"n": "Dragonfly Yellowjacket",
+"m": "DRAK",
+"f": "Racing"
+},
+{
+"n": "Golem",
+"m": "DRAK",
+"f": "Starter / Light Mining"
+},
+{
+"n": "Golem OX",
+"m": "DRAK",
+"f": "Light Freight"
+},
+{
+"n": "Herald",
+"m": "DRAK",
+"f": "Medium Data"
+},
+{
+"n": "Ironclad",
+"m": "DRAK",
+"f": "Heavy Freight"
+},
+{
+"n": "Ironclad Assault",
+"m": "DRAK",
+"f": "Heavy Dropship"
+},
+{
+"n": "Kraken",
+"m": "DRAK",
+"f": "Multi-Role / Light Carrier"
+},
+{
+"n": "Kraken Privateer",
+"m": "DRAK",
+"f": "Multi-Role / Light Carrier"
+},
+{
+"n": "Marauder",
+"m": "DRAK",
+"f": "Medium Fighter"
+},
+{
+"n": "Mule",
+"m": "DRAK",
+"f": "Light Freight"
+},
+{
+"n": "Pitbull",
+"m": "DRAK",
+"f": "Snub Fighter"
+},
+{
+"n": "Vulture",
+"m": "DRAK",
+"f": "Light Salvage"
+},
+{
+"n": "Blade",
+"m": "ESPR",
+"f": "Light Fighter"
+},
+{
+"n": "Glaive",
+"m": "ESPR",
+"f": "Medium Fighter"
+},
+{
+"n": "Prowler",
+"m": "ESPR",
+"f": "Dropship"
+},
+{
+"n": "Prowler Utility",
+"m": "ESPR",
+"f": "Light Freight"
+},
+{
+"n": "Stinger",
+"m": "ESPR",
+"f": "Heavy Fighter"
+},
+{
+"n": "Talon",
+"m": "ESPR",
+"f": "Light Fighter"
+},
+{
+"n": "Talon Shrike",
+"m": "ESPR",
+"f": "Light Fighter"
+},
+{
+"n": "Hyūn",
+"m": "GAMA",
+"f": "Generalist"
+},
+{
+"n": "Railen",
+"m": "GAMA",
+"f": "Medium Freight"
+},
+{
+"n": "Syulen",
+"m": "GAMA",
+"f": "Starter / Pathfinder"
+},
+{
+"n": "Tyilui",
+"m": "GAMA",
+"f": "Snub Carrier"
+},
+{
+"n": "Basher",
+"m": "GREY",
+"f": "Light Fighter"
+},
+{
+"n": "Shiv",
+"m": "GREY",
+"f": "Heavy Fighter"
+},
+{
+"n": "MDC",
+"m": "GRIN",
+"f": "Anti-Air"
+},
+{
+"n": "MTC",
+"m": "GRIN",
+"f": "Pathfinder"
+},
+{
+"n": "PTV",
+"m": "GRIN",
+"f": "Passenger"
+},
+{
+"n": "ROC",
+"m": "GRIN",
+"f": "Light Mining"
+},
+{
+"n": "ROC-DS",
+"m": "GRIN",
+"f": "Light Mining"
+},
+{
+"n": "STV",
+"m": "GRIN",
+"f": "Passenger"
+},
+{
+"n": "UTV",
+"m": "GRIN",
+"f": "Passenger"
+},
+{
+"n": "L-21 Wolf",
+"m": "KRIG",
+"f": "Light Fighter"
+},
+{
+"n": "L-22 Alpha Wolf",
+"m": "KRIG",
+"f": "Light Fighter"
+},
+{
+"n": "P-52 Merlin",
+"m": "KRIG",
+"f": "Snub Fighter"
+},
+{
+"n": "P-72 Archimedes",
+"m": "KRIG",
+"f": "Racing"
+},
+{
+"n": "P-72 Archimedes Emerald",
+"m": "KRIG",
+"f": "Racing"
+},
+{
+"n": "S-65 Stingray",
+"m": "KRIG",
+"f": "Medium Fighter"
+},
+{
+"n": "Fury",
+"m": "MRAI",
+"f": "Snub Fighter"
+},
+{
+"n": "Fury LX",
+"m": "MRAI",
+"f": "Racing"
+},
+{
+"n": "Fury MX",
+"m": "MRAI",
+"f": "Snub Fighter"
+},
+{
+"n": "Guardian",
+"m": "MRAI",
+"f": "Heavy Fighter"
+},
+{
+"n": "Guardian MX",
+"m": "MRAI",
+"f": "Heavy Fighter"
+},
+{
+"n": "Guardian QI",
+"m": "MRAI",
+"f": "Interdiction"
+},
+{
+"n": "Pulse",
+"m": "MRAI",
+"f": "Pathfinder"
+},
+{
+"n": "Pulse LX",
+"m": "MRAI",
+"f": "Racing"
+},
+{
+"n": "Razor",
+"m": "MRAI",
+"f": "Racing"
+},
+{
+"n": "Razor EX",
+"m": "MRAI",
+"f": "Stealth Fighter"
+},
+{
+"n": "Razor LX",
+"m": "MRAI",
+"f": "Racing"
+},
+{
+"n": "Endeavor",
+"m": "MISC",
+"f": "Heavy Science"
+},
+{
+"n": "Expanse",
+"m": "MISC",
+"f": "Refinery"
+},
+{
+"n": "Fortune",
+"m": "MISC",
+"f": "Light Salvage"
+},
+{
+"n": "Freelancer",
+"m": "MISC",
+"f": "Light Freight"
+},
+{
+"n": "Freelancer DUR",
+"m": "MISC",
+"f": "Expedition"
+},
+{
+"n": "Freelancer MAX",
+"m": "MISC",
+"f": "Medium Freight"
+},
+{
+"n": "Freelancer MIS",
+"m": "MISC",
+"f": "Gunship"
+},
+{
+"n": "Hull A",
+"m": "MISC",
+"f": "Light Freight"
+},
+{
+"n": "Hull B",
+"m": "MISC",
+"f": "Medium Freight"
+},
+{
+"n": "Hull C",
+"m": "MISC",
+"f": "Heavy Freight"
+},
+{
+"n": "Hull D",
+"m": "MISC",
+"f": "Heavy Freight"
+},
+{
+"n": "Hull E",
+"m": "MISC",
+"f": "Heavy Freight"
+},
+{
+"n": "Odyssey",
+"m": "MISC",
+"f": "Expedition"
+},
+{
+"n": "Prospector",
+"m": "MISC",
+"f": "Light Mining"
+},
+{
+"n": "RAPTOR",
+"m": "MISC",
+"f": "Cleaning"
+},
+{
+"n": "Reliant Kore",
+"m": "MISC",
+"f": "Starter / Light Freight"
+},
+{
+"n": "Reliant Mako",
+"m": "MISC",
+"f": "Reporting"
+},
+{
+"n": "Reliant Sen",
+"m": "MISC",
+"f": "Light Science"
+},
+{
+"n": "Reliant Tana",
+"m": "MISC",
+"f": "Light Fighter"
+},
+{
+"n": "Starfarer",
+"m": "MISC",
+"f": "Heavy Refueling"
+},
+{
+"n": "Starfarer Gemini",
+"m": "MISC",
+"f": "Heavy Refueling"
+},
+{
+"n": "Starlancer MAX",
+"m": "MISC",
+"f": "Medium Freight"
+},
+{
+"n": "Starlancer TAC",
+"m": "MISC",
+"f": "Gunship"
+},
+{
+"n": "Starlite",
+"m": "MISC",
+"f": "Light Refueling"
+},
+{
+"n": "100i",
+"m": "ORIG",
+"f": "Starter / Pathfinder"
+},
+{
+"n": "125a",
+"m": "ORIG",
+"f": "Light Fighter"
+},
+{
+"n": "135c",
+"m": "ORIG",
+"f": "Light Freight"
+},
+{
+"n": "300i",
+"m": "ORIG",
+"f": "Luxury Touring"
+},
+{
+"n": "315p",
+"m": "ORIG",
+"f": "Pathfinder"
+},
+{
+"n": "325a",
+"m": "ORIG",
+"f": "Interceptor"
+},
+{
+"n": "350r",
+"m": "ORIG",
+"f": "Racing"
+},
+{
+"n": "400i",
+"m": "ORIG",
+"f": "Expedition"
+},
+{
+"n": "600i Explorer",
+"m": "ORIG",
+"f": "Expedition"
+},
+{
+"n": "600i Touring",
+"m": "ORIG",
+"f": "Luxury Touring"
+},
+{
+"n": "85X",
+"m": "ORIG",
+"f": "Touring"
+},
+{
+"n": "890 Jump",
+"m": "ORIG",
+"f": "Luxury Touring"
+},
+{
+"n": "G12",
+"m": "ORIG",
+"f": "Touring"
+},
+{
+"n": "G12a",
+"m": "ORIG",
+"f": "Military"
+},
+{
+"n": "G12r",
+"m": "ORIG",
+"f": "Racing"
+},
+{
+"n": "M50",
+"m": "ORIG",
+"f": "Racing"
+},
+{
+"n": "M60",
+"m": "ORIG",
+"f": "Interceptor"
+},
+{
+"n": "M80",
+"m": "ORIG",
+"f": "Heavy Fighter"
+},
+{
+"n": "X1",
+"m": "ORIG",
+"f": "Passenger"
+},
+{
+"n": "X1 Force",
+"m": "ORIG",
+"f": "Passenger"
+},
+{
+"n": "X1 Velocity",
+"m": "ORIG",
+"f": "Racing"
+},
+{
+"n": "Apollo Medivac",
+"m": "RSI",
+"f": "Medical"
+},
+{
+"n": "Apollo Triage",
+"m": "RSI",
+"f": "Medical"
+},
+{
+"n": "Arrastra",
+"m": "RSI",
+"f": "Mining / Refining"
+},
+{
+"n": "Aurora Mk I CL",
+"m": "RSI",
+"f": "Light Freight"
+},
+{
+"n": "Aurora Mk I ES",
+"m": "RSI",
+"f": "Starter / Pathfinder"
+},
+{
+"n": "Aurora Mk I LN",
+"m": "RSI",
+"f": "Light Fighter"
+},
+{
+"n": "Aurora Mk I LX",
+"m": "RSI",
+"f": "Pathfinder"
+},
+{
+"n": "Aurora Mk I MR",
+"m": "RSI",
+"f": "Light Fighter"
+},
+{
+"n": "Aurora Mk I SE",
+"m": "RSI",
+"f": "Light Fighter"
+},
+{
+"n": "Aurora Mk II",
+"m": "RSI",
+"f": "Starter / Light Fighter"
+},
+{
+"n": "Constellation Mk IV Andromeda",
+"m": "RSI",
+"f": "Medium Freight / Gun Ship"
+},
+{
+"n": "Constellation Mk IV Aquila",
+"m": "RSI",
+"f": "Expedition"
+},
+{
+"n": "Constellation Mk IV Phoenix",
+"m": "RSI",
+"f": "Luxury Touring"
+},
+{
+"n": "Constellation Mk IV Taurus",
+"m": "RSI",
+"f": "Medium Freight"
+},
+{
+"n": "Constellation Mk V Centaurus",
+"m": "RSI",
+"f": "Medium Freight / Gun Ship"
+},
+{
+"n": "Galaxy",
+"m": "RSI",
+"f": "Modular"
+},
+{
+"n": "Hermes",
+"m": "RSI",
+"f": "Medium Freight"
+},
+{
+"n": "Lynx",
+"m": "RSI",
+"f": "Luxury Touring"
+},
+{
+"n": "Mantis",
+"m": "RSI",
+"f": "Interdiction"
+},
+{
+"n": "Meteor",
+"m": "RSI",
+"f": "Medium Fighter"
+},
+{
+"n": "Orion",
+"m": "RSI",
+"f": "Heavy Mining"
+},
+{
+"n": "Perseus",
+"m": "RSI",
+"f": "Heavy Gunship"
+},
+{
+"n": "Polaris",
+"m": "RSI",
+"f": "Corvette"
+},
+{
+"n": "Salvation",
+"m": "RSI",
+"f": "Starter / Light Salvage"
+},
+{
+"n": "Scorpius",
+"m": "RSI",
+"f": "Heavy Fighter"
+},
+{
+"n": "Scorpius Antares",
+"m": "RSI",
+"f": "Heavy Fighter"
+},
+{
+"n": "Skylark",
+"m": "RSI",
+"f": "Snub Fighter"
+},
+{
+"n": "Ursa",
+"m": "RSI",
+"f": "Pathfinder"
+},
+{
+"n": "Ursa Fortuna",
+"m": "RSI",
+"f": "Pathfinder"
+},
+{
+"n": "Ursa Medivac",
+"m": "RSI",
+"f": "Medical"
+},
+{
+"n": "Zeus Mk II CL",
+"m": "RSI",
+"f": "Medium Freight"
+},
+{
+"n": "Zeus Mk II ES",
+"m": "RSI",
+"f": "Expedition"
+},
+{
+"n": "Zeus Mk II MR",
+"m": "RSI",
+"f": "Interdiction"
+},
+{
+"n": "Cyclone",
+"m": "TMBL",
+"f": "Passenger"
+},
+{
+"n": "Cyclone AA",
+"m": "TMBL",
+"f": "Anti-Air"
+},
+{
+"n": "Cyclone MT",
+"m": "TMBL",
+"f": "Anti-Air"
+},
+{
+"n": "Cyclone RC",
+"m": "TMBL",
+"f": "Racing"
+},
+{
+"n": "Cyclone RN",
+"m": "TMBL",
+"f": "Pathfinder"
+},
+{
+"n": "Cyclone TR",
+"m": "TMBL",
+"f": "Anti-Vehicle"
+},
+{
+"n": "Nova",
+"m": "TMBL",
+"f": "Heavy Tank"
+},
+{
+"n": "Ranger CV",
+"m": "TMBL",
+"f": "Touring"
+},
+{
+"n": "Ranger RC",
+"m": "TMBL",
+"f": "Racing"
+},
+{
+"n": "Ranger TR",
+"m": "TMBL",
+"f": "Combat"
+},
+{
+"n": "Storm",
+"m": "TMBL",
+"f": "Light Tank"
+},
+{
+"n": "Storm AA",
+"m": "TMBL",
+"f": "Light Tank"
+},
+{
+"n": "Scythe",
+"m": "VNCL",
+"f": "Medium Fighter"
+}
+]
+}
