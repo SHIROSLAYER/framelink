@@ -105,7 +105,9 @@ Passos:
 3. Na janela do FrameLink, vá em **Primeiros passos** e clique em **Confiar** quando ele perguntar se o celular é seu.
    Depois ele instala o app no celular, liga o painel e mostra o que falta.
 
-As configurações ficam em `%APPDATA%\FrameLink` e o programa em `%LOCALAPPDATA%\FrameLink\app`. Quem usava o
+As configurações ficam em `%APPDATA%\FrameLink` e o programa em `%LOCALAPPDATA%\FrameLink\app`. O FrameLink guarda
+cópias das configurações em `Documentos\FrameLink`, sem os campos de senha e as chaves de acesso, e se oferece para trazê-las de
+volta se a pasta for apagada. Uma senha digitada dentro de um atalho ou página pode ir junto. Quem usava o
 PhoneBox desta mesma página: na primeira vez, o FrameLink copia as configurações antigas e troca o app do celular
 pelo novo.
 

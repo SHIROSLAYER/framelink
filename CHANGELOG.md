@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## 0.13.0.3 — 2026-12-23
+
+**Suas configurações não se perdem mais numa limpeza:**
+
+- **Cópia automática:** depois de cada mudança, o FrameLink guarda uma cópia em `Documentos\FrameLink`: as 5 mais novas e a última de cada um dos 10 dias mais recentes. Ela tem páginas, atalhos, regras, teclas e ajustes. Os campos de senha, as chaves de acesso, as conexões com outros serviços e as imagens que você colocou ficam de fora. Uma senha digitada dentro de um atalho ou página pode ir junto.
+- **Restaurar:** em **Início › Sistema › Cópia**, escolha uma data para voltar. Antes, o programa guarda as configurações de agora.
+- **Arquivo apagado ou estragado:** se as configurações somem com o programa ligado, ele grava o arquivo de novo sozinho, com as chaves e o que o celular precisa para se conectar. Ícones, sons e imagens que você colocou não voltam. Se somem ou estragam com ele fechado, ele traz de volta a versão de antes da última mudança e avisa. E, se a pasta inteira sumir, ele não abre mais zerado sem dizer nada: avisa e oferece as cópias.
+
 ## 0.13.0.2 — 2026-12-23
 
 **Três detalhes das configurações:** as perguntas da janela (excluir página, substituir tudo, remover) aparecem com o nome do FrameLink, e não mais "127.0.0.1:8765 diz"; o ícone do widget **E-mail** ficou desenhado como os outros (quase sumia no tema claro); e **Reverter** não apaga mais, por alguns segundos, o aviso de como o telefone está conectado.
