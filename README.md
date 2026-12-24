@@ -7,8 +7,7 @@ Para Windows. Sem root, sem conta e sem nuvem: tudo fica entre o seu PC e o seu 
 <p align="center">
   <a href="https://github.com/SHIROSLAYER/framelink/releases/latest"><b>Baixar</b></a> ·
   <a href="#como-instalar"><b>Como instalar</b></a> ·
-  <a href="#star-citizen"><b>Star Citizen</b></a> ·
-  <a href="#de-onde-vem"><b>De onde vem</b></a>
+  <a href="#star-citizen"><b>Star Citizen</b></a>
 </p>
 
 <p align="center">
@@ -78,7 +77,7 @@ O comando de voz é novo, ainda está em ajuste e vem desligado. Com o painel do
 
 <sub>Projeto de fã, sem ligação com a Cloud Imperium Games. Nas imagens do README, os dados da nave, a resposta ao comando de voz, a música, a cidade e os nomes do PC e do celular são de exemplo.</sub>
 
-## O que este projeto tem de próprio
+## Destaques
 
 - **Janela de configurações nova:** tela de Início com o essencial, menu lateral, Primeiros passos guiados, um visual
   só para todos os cartões e tudo em **português do Brasil**.
@@ -107,9 +106,7 @@ Passos:
 
 As configurações ficam em `%APPDATA%\FrameLink` e o programa em `%LOCALAPPDATA%\FrameLink\app`. O FrameLink guarda
 cópias das configurações em `Documentos\FrameLink`, sem os campos de senha e as chaves de acesso, e se oferece para trazê-las de
-volta se a pasta for apagada. Uma senha digitada dentro de um atalho ou página pode ir junto. Quem usava o
-PhoneBox desta mesma página: na primeira vez, o FrameLink copia as configurações antigas e troca o app do celular
-pelo novo.
+volta se a pasta for apagada. Uma senha digitada dentro de um atalho ou página pode ir junto.
 
 ## Segurança e privacidade
 
@@ -119,14 +116,7 @@ pelo novo.
 - O celular só pede **ações conhecidas** ao PC (nunca um comando, caminho ou endereço para o PC executar).
 - Nada vai para a nuvem. Integrações (Discord, Home Assistant, Spotify e outras) só ligam se você configurar.
 
-## De onde vem
-
-O FrameLink é um **fork do [PhoneBox](https://github.com/ersinkoc/phonebox)**, criado por **Ersin KOÇ** e
-publicado sob a licença MIT. A base (o programa, o app, os widgets e as integrações) é trabalho dele; este repositório
-acrescenta as mudanças listadas acima e é mantido à parte. A documentação detalhada de
-cada integração, em inglês, está na [página do PhoneBox](https://github.com/ersinkoc/phonebox/blob/main/docs/GUIDE.md).
-Esta página traz o programa pronto para baixar e as novidades de cada versão.
-
 ## Licença
 
-MIT — veja [LICENSE](LICENSE). Os avisos de terceiros estão em [THIRD-PARTY-NOTICES.txt](agent/PhoneBox.Agent/THIRD-PARTY-NOTICES.txt).
+Copyright © 2026 SHIROSLAYER. Todos os direitos reservados. O uso é gratuito; veja a [licença](LICENCA.md). As partes de
+terceiros e as licenças delas estão em [THIRD-PARTY-NOTICES.txt](agent/PhoneBox.Agent/THIRD-PARTY-NOTICES.txt).
