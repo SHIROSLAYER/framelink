@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.13.0.8 — 2026-12-28
+
+- **Peças e rotas do Star Citizen, feeds e agenda em mais redes:** quando um site tinha mais de um endereço e o primeiro não respondia na sua rede, o programa não conseguia ler o site. Agora ele tenta os outros, como os navegadores fazem.
+
 ## 0.13.0.7 — 2026-12-28
 
 - **Star Citizen, peças da nave:** uma tela nova no botão Mais mostra as peças de fábrica da nave (escudo, quântico, energia, refrigeração, armas e radar), quanto a melhor peça à venda é superior, onde comprar mais barato e quanto custa trocar todas. A comparação usa um valor por tipo de peça e é sempre com a peça de fábrica, porque o jogo não informa o que você já trocou.
