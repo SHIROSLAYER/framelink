@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.13.0.7 — 2026-12-28
+
+- **Star Citizen, peças da nave:** uma tela nova no botão Mais mostra as peças de fábrica da nave (escudo, quântico, energia, refrigeração, armas e radar), quanto a melhor peça à venda é superior, onde comprar mais barato e quanto custa trocar todas. A comparação usa um valor por tipo de peça e é sempre com a peça de fábrica, porque o jogo não informa o que você já trocou.
+- **Star Citizen, rota e carga:** uma tela nova no fim do botão Mais mostra as quatro rotas de maior lucro para o espaço livre da nave e o seu dinheiro: o que comprar, onde vender, quanto a loja ainda compra e de quando é cada preço. Aparece na nave e a pé. Os preços são da comunidade (UEX) e as contas são feitas no seu computador; só o modelo da nave é enviado, para achar as peças dela na Star Citizen Wiki.
+
 ## 0.13.0.5 — 2026-12-24
 
 **Star Citizen com a cara de cada nave:** o painel do celular muda sozinho conforme o fabricante: cores, formato das teclas e fundo lembram o cockpit dele. São 19, de RSI e Drake a Banu e Vanduul. As teclas ficam no mesmo lugar, o combate continua vermelho, e a cor que você escolheu para uma nave continua valendo.

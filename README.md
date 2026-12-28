@@ -61,6 +61,9 @@ O FrameLink já tem um pé dentro do Star Citizen: o celular vira um painel de t
   estado lido do jogo (ligado, desligado, recolhido).
 - **Páginas por modo:** voo, combate, quântico, mineração, salvamento, escaneamento e reabastecimento, além das teclas
   de quando você está a pé.
+- **Rota e carga:** as quatro rotas de maior lucro para o espaço livre da nave e o seu dinheiro, com o lugar de comprar, o
+  de vender e a idade de cada preço.
+- **Peças da nave:** compara as peças de fábrica com as que estão à venda e mostra a loja mais barata.
 - **Dados do voo:** escudos, casco, combustível quântico, altitude, velocidade e destino do salto.
 - **Comando de voz:** segure **FALAR** no celular, diga "baixar trem de pouso" ou "liga as luzes" e solte. Quem ouve é o
   microfone do PC. São 158 comandos, em português ou inglês, com frases que você pode mudar. O reconhecimento roda no
@@ -74,6 +77,8 @@ O FrameLink já tem um pé dentro do Star Citizen: o celular vira um painel de t
 
 O comando de voz é novo, ainda está em ajuste e vem desligado. Com o painel do Star Citizen já ligado, ative em
 **Configurações › Jogos › Star Citizen › Comando de voz**. Ejetar, autodestruir, saída de emergência e soltar carga nunca saem por voz.
+
+<sub>Preços informados pela comunidade: [UEX](https://uexcorp.space). Dados das naves e das peças: [Star Citizen Wiki](https://api.star-citizen.wiki). Para isso, o PC consulta os dois sites só enquanto uma dessas telas está aberta e envia apenas o modelo da nave.</sub>
 
 <sub>Projeto de fã, sem ligação com a Cloud Imperium Games. Nas imagens do README, os dados da nave, a resposta ao comando de voz, a música, a cidade e os nomes do PC e do celular são de exemplo.</sub>
 
